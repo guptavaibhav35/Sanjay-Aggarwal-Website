@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Corporate Infrastructure Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="logo">
+    <a href="index.html"><img src="hero-site/images/LOGO.jpeg" alt="Company Logo"></a>
+  </div>
+
+  <nav>
+    <a href="about.html">ABOUT</a>
+    <a href="board.html">BOARD</a>
+    <a href="BUSINESSES.html">BUSINESSES</a>
+    <a href="COMPANIES.html">COMPANIES</a>
+    <a href="TIMELINE.html">TIMELINE</a>
+    <a href="index.html">IMPACT</a>
+    <a href="index.html">MEDIA</a>
+    <a href="CONTACT.html">CONTACT</a>
+  </nav>
+</header>
+
+<!-- ================= HERO SLIDER ================= -->
+<section class="hero">
+  <!-- 
+    Hero slides (video + images) 
+    are injected by script.js
+  -->
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h1 id="hero-title">Building India’s<br>Future</h1>
+    <p id="hero-text">
+      Engineering & Construction • Energy • Water • Infrastructure • Real Estate • Financial Services
+    </p>
+    <a href="#" class="hero-btn">Explore More</a>
+  </div>
+
+  <!-- Controls -->
+  <div class="hero-controls">
+    <button onclick="pauseSlide()">❚❚</button>
+    <button onclick="prevSlide()">‹</button>
+    <button onclick="nextSlide()">›</button>
+  </div>
+
+  <!-- Dots -->
+  <div class="hero-dots">
+    <span class="dot active" onclick="goToSlide(0)"></span>
+    <span class="dot" onclick="goToSlide(1)"></span>
+    <span class="dot" onclick="goToSlide(2)"></span>
+  </div>
+</section>
+
+<!-- ================= WHAT WE DO ================= -->
+<section class="what-we-do">
+  <div class="container">
+    <div class="wwd-header">
+      <h2>What we do</h2>
+      <div class="wwd-arrows">
+        <button onclick="scrollWWD(-1)">&#8249;</button>
+        <button onclick="scrollWWD(1)">&#8250;</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wwd-container" id="wwdContainer">
+    <div class="wwd-card">
+      <img src="hero-site/images/img.png" alt="Engineering & Construction">
+      <div class="wwd-overlay">
+        <h3>Engineering & Construction</h3>
+        <p>Turning bold ideas into solid foundations</p>
+        <a href="#" class="wwd-link">READ MORE →</a>
+      </div>
+    </div>
+
+    <div class="wwd-card">
+      <img src="hero-site/images/img2.png" alt="Infrastructure">
+      <div class="wwd-overlay">
+        <h3>Infrastructure</h3>
+        <p>Empowering mobility, fueling progress</p>
+        <a href="#" class="wwd-link">READ MORE →</a>
+      </div>
+    </div>
+
+    <div class="wwd-card">
+      <img src="hero-site/images/img3.png" alt="Energy">
+      <div class="wwd-overlay">
+        <h3>Energy</h3>
+        <p>Powering progress, energising India</p>
+        <a href="#" class="wwd-link">READ MORE →</a>
+      </div>
+    </div>
+
+    <div class="wwd-card">
+      <img src="hero-site/images/img4.png" alt="Real Estate">
+      <div class="wwd-overlay">
+        <h3>Real Estate</h3>
+        <p>Homes that inspire, spaces that endure</p>
+        <a href="#" class="wwd-link">READ MORE →</a>
+      </div>
+    </div>
+
+    <div class="wwd-card">
+      <img src="hero-site/images/img.png" alt="Water">
+      <div class="wwd-overlay">
+        <h3>Water</h3>
+        <p>Sustaining life, one drop at a time</p>
+        <a href="#" class="wwd-link">READ MORE →</a>
+      </div>
+    </div>
+
+    <div class="wwd-card">
+      <img src="hero-site/images/img2.png" alt="Financial Services">
+      <div class="wwd-overlay">
+        <h3>Financial Services</h3>
+        <p>Financial solutions for global impact</p>
+        <a href="#" class="wwd-link">READ MORE →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OUR STORY (NEW SECTION) ================= -->
+<section class="our-story">
+
+  <div class="container">
+
+    <div class="our-story-grid">
+
+      <!-- LEFT CONTENT -->
+      <div class="our-story-text">
+        <span class="story-tag">Our story</span>
+
+        <h2>
+          Crafting legacy with a <br>
+          sustainable vision
+        </h2>
+
+        <p>
+          Sanjay Agarwal Pvt Ltd delivers innovative solutions in engineering,
+          infrastructure, and construction—building institutional landmarks
+          and purposeful spaces across India.
+        </p>
+
+        <a href="#" class="story-btn">READ MORE</a>
+      </div>
+
+      <!-- RIGHT IMAGE: Directorate Technical Education Srinagar - SANJAY AGARWAL PRIVATE LIMITED -->
+      <div class="our-story-image">
+        <img src="hero-site/images/our-story.png" alt="Sanjay Agarwal Pvt Ltd - Directorate Technical Education Srinagar" onerror="this.onerror=null; this.src='hero-site/images/image.png'; this.alt='Sanjay Agarwal Pvt Ltd';">
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- ================= MILESTONES ================= -->
+<section class="milestones">
+   <div class="container">
+     <div class="milestones-content">
+      <div class="milestones-text">
+        <span class="milestones-tag">Our milestones</span>
+        <h2>
+          A tradition of excellence,<br>
+          a century of leadership
+        </h2>
+        <p>
+          Explore our landmark projects and impact from 2025 onwards with our interactive timeline.
+        </p>
+        <a href="TIMELINE.html" class="milestones-btn" style="display: inline-block; padding: 14px 30px; background: #0f172a; color: #fff; border: none; font-weight: 500; font-size: 14px; cursor: pointer; text-decoration: none; transition: background 0.3s ease;">EXPLORE THE TIMELINE</a>
+      </div>
+      <div class="milestones-year">
+        <span class="year-start">2025</span>
+        <div class="year-line"></div>
+        <span class="year-end">2026</span>
+      </div>
+    </div>
+
+    <div class="milestones-gallery">
+      <div class="milestone-item"><img src="hero-site/images/img.png" alt="Project"></div>
+      <div class="milestone-item"><img src="hero-site/images/img2.png" alt="Project"></div>
+      <div class="milestone-item"><img src="hero-site/images/img3.png" alt="Project"></div>
+      <div class="milestone-item"><img src="hero-site/images/img4.png" alt="Project"></div>
+      <div class="milestone-item"><img src="hero-site/images/image.png" alt="Project"></div>
+      <div class="milestone-item"><img src="hero-site/images/hero2.jpeg" alt="Project"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer-container">
+    <div class="footer-col footer-brand">
+      <h3 class="footer-logo">SANJAY AGARWAL PVT LTD</h3>
+      <p>
+        Building landmarks and creating enduring value through engineering excellence,
+        innovation, and commitment to quality in construction and infrastructure.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4>QUICK LINKS</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="index.html">Our Projects</a></li>
+        <li><a href="BUSINESSES.html">Services</a></li>
+        <li><a href="index.html">Careers</a></li>
+        <li><a href="CONTACT.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>SERVICES</h4>
+      <ul>
+        <li><a href="#">Engineering & Construction</a></li>
+        <li><a href="#">Infrastructure</a></li>
+        <li><a href="#">Institutional Buildings</a></li>
+        <li><a href="#">Real Estate</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>CONTACT</h4>
+      <ul class="footer-contact">
+        <li>17 Shimla Enclave, G.M.S Road, Dehradun, Uttarakhand – 248001</li>
+        <li><a href="tel:+918077908191">+91 8077908191</a></li>
+        <li><a href="mailto:contact@sanjayagarwal.co.in">contact@sanjayagarwal.co.in</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© <span class="footer-company">SANJAY AGARWAL PRIVATE LIMITED</span> &nbsp;|&nbsp; <a href="#">Disclaimer</a> &nbsp;|&nbsp; <a href="#">Terms & Conditions</a></p>
+      <p class="footer-description">
+        Sanjay Agarwal Private Limited is a professionally managed company engaged in engineering,
+        construction, and infrastructure development. We deliver institutional projects, commercial
+        and residential developments with a focus on quality, timely execution, and sustainable
+        practices. Our work reflects our commitment to building lasting value for our clients
+        and communities.
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
