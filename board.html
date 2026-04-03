@@ -2,12 +2,142 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Board of Directors - Corporate Infrastructure Website</title>
+  <title>Leadership & Board of Directors - Sanjay Agarwal Pvt Ltd</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    /* Custom style for the fixed leadership layout */
+    .leadership-integrated-section {
+      margin-top: 80px; 
+      padding: 80px 0; 
+      background: #fff;
+    }
+    
+    /* Profiles Grid (Top Row) */
+    .leadership-profiles-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      margin-bottom: 60px;
+    }
+    
+    .profile-card {
+      text-align: center;
+    }
+    
+    .profile-img-container {
+      width: 100%;
+      aspect-ratio: 3/4;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.1);
+      margin-bottom: 24px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    
+    .profile-img-container:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+    
+    .profile-img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center top;
+    }
+    
+    .profile-name {
+      font-size: 32px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+    
+    .profile-title {
+      font-size: 18px;
+      color: #0d9488;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* Content Box (Bottom Row) */
+    .leadership-content-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 60px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+    }
+
+    .content-section {
+      margin-bottom: 50px;
+    }
+
+    .content-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .content-heading {
+      font-size: 26px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #0d9488;
+      display: inline-block;
+      padding-bottom: 8px;
+    }
+
+    .content-text {
+      font-size: 16px;
+      color: #475569;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .content-list {
+      list-style-type: none;
+      padding: 0;
+      margin: 20px 0;
+    }
+
+    .content-list li {
+      font-size: 16px;
+      color: #475569;
+      line-height: 1.8;
+      margin-bottom: 12px;
+    }
+
+    .content-list span {
+      color: #0d9488;
+      font-weight: 700;
+      margin-right: 8px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 1024px) {
+      .leadership-content-box {
+        padding: 40px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .leadership-profiles-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .leadership-content-box {
+        padding: 30px 20px;
+      }
+      .board-members-grid {
+        grid-template-columns: 1fr !important;
+      }
+    }
+  </style>
 </head>
 <body>
 
-<!-- ================= NAVBAR ================= -->
 <header class="navbar">
   <div class="logo">
     <a href="index.html"><img src="hero-site/images/LOGO.jpeg" alt="Company Logo"></a>
@@ -25,109 +155,113 @@
   </nav>
 </header>
 
-<!-- ================= BOARD PAGE CONTENT ================= -->
-<section class="board-section" style="margin-top: 80px; padding: 80px; background: #fff;">
+<section class="leadership-integrated-section">
   <div class="container">
     
-    <!-- Main Heading -->
     <div class="board-header">
-      <h1 style="font-size: 56px; font-weight: 600; color: #0f172a; margin-bottom: 80px;">Board of Directors</h1>
+      <h1 style="font-size: 56px; font-weight: 600; color: #0f172a; margin-bottom: 80px; text-align: center;">Leadership</h1>
     </div>
 
-    <!-- Chairman Section -->
-    <div class="chairman-section" style="margin-bottom: 100px;">
-      <div class="chairman-header" style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 40px;">
-        <div style="flex: 1;"></div>
-        <div style="flex: 1; text-align: right;">
-          <h2 style="font-size: 32px; font-weight: 600; color: #0f172a;">Chairman</h2>
-        </div>
-      </div>
+    <div class="leadership-profiles-grid">
       
-      <div class="chairman-content" style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start;">
-        <div style="flex: 1;"></div>
-        <div class="chairman-profile">
-          <div class="board-member-image" style="width: 100%; aspect-ratio: 3/4; overflow: hidden; border-radius: 8px; margin-bottom: 24px; background: #f1f5f9;">
-            <img src="hero-site/images/image.png" alt="Chairman" style="width: 100%; height: 100%; object-fit: cover;">
-          </div>
-          <div class="board-member-info">
-            <h3 style="font-size: 24px; font-weight: 600; color: #0f172a; margin-bottom: 8px;">Mr. Sanjay Agarwal</h3>
-            <p style="font-size: 18px; color: #475569; margin-bottom: 4px;">Chairman</p>
-            <p style="font-size: 16px; color: #64748b;">Sanjay Agarwal Private Limited</p>
-          </div>
+      <div class="profile-card">
+        <div class="profile-img-container">
+          <img src="hero-site\images\SANJAY AGARWAL FOUNDER.png" alt="Mr. Sanjay Agarwal" class="profile-img">
         </div>
+        <h2 class="profile-name">Mr. Sanjay Agarwal</h2>
+        <p class="profile-title">Founder & Chairman</p>
       </div>
+
+      <div class="profile-card">
+        <div class="profile-img-container">
+          <img src="hero-site\images\VAIBHAV AGGARWAL CEO.png" alt="Vaibhav Aggarwal" class="profile-img">
+        </div>
+        <h2 class="profile-name">Vaibhav Aggarwal</h2>
+        <p class="profile-title">Chief Executive Officer</p>
+      </div>
+
     </div>
 
-    <!-- Board Members Grid -->
-    <div class="board-members-grid">
-      <div class="board-member-card">
-        <div class="board-member-image" style="width: 100%; aspect-ratio: 3/4; overflow: hidden; border-radius: 8px; margin-bottom: 24px; background: #f1f5f9;">
-          <img src="hero-site/images/img.png" alt="Board Member" style="width: 100%; height: 100%; object-fit: cover;">
-        </div>
-        <div class="board-member-info">
-          <h3 style="font-size: 20px; font-weight: 600; color: #0f172a; margin-bottom: 8px;">Mr. Firoze Bhathena</h3>
-          <p style="font-size: 16px; color: #475569; margin-bottom: 4px;">Executive Director</p>
-          <p style="font-size: 14px; color: #64748b;">Shapoorji Pallonji & Company Pvt. Ltd.</p>
+    <div class="leadership-content-box">
+      
+      <div class="content-section">
+        <h3 class="content-heading">About Our Founder</h3>
+        <p class="content-text">
+          Since our founding in 1987, Mr. Sanjay Agarwal has been the guiding force behind our reputation in the government construction industry. His foundational values of integrity, precision, and an unwavering commitment to nation-building continue to be the pillars of our organization today.
+        </p>
+      </div>
+
+      <div class="content-section">
+        <h3 class="content-heading">A Message from Our CEO</h3>
+        <p class="content-text" style="font-weight: 600; color: #0f172a;">To our Valued Partners, Clients, and Team Members,</p>
+        <p class="content-text">
+          Since our founding in 1987, Sanjay Agarwal has been a trusted name in the government construction industry. We built our reputation on a foundation of integrity, precision, and an unwavering commitment to nation building.
+        </p>
+        <p class="content-text">
+          When I stepped into my role in 2019, I saw an incredible opportunity to build upon that legacy. My vision was simple yet ambitious: to take the excellence we are known for and scale it across new horizons.
+        </p>
+        
+        <h4 style="font-size: 20px; font-weight: 600; color: #0f172a; margin-top: 30px; margin-bottom: 10px;">Expanding Our Horizons</h4>
+        <ul class="content-list">
+          <li><span>• Sector Diversification:</span> While our roots remain deep in government infrastructure, we have strategically diversified our expertise. We are now delivering high-impact projects across a broader range of construction sectors.</li>
+          <li><span>• Geographic Reach:</span> Excellence should know no boundaries. We have transitioned from a regional powerhouse to a pan India entity, establishing a presence in various states and communities.</li>
+        </ul>
+        
+        <h4 style="font-size: 20px; font-weight: 600; color: #0f172a; margin-top: 30px; margin-bottom: 10px;">Looking Ahead</h4>
+        <p class="content-text">
+          Our growth is not just about numbers or locations; it is about the impact we leave behind. As we continue to evolve, our core mission remains the same: to deliver infrastructure that stands the test of time and fuels the country's progress.
+        </p>
+        <p class="content-text">
+          Thank you for being a part of our story since 1987. The journey since 2019 has been transformative, and we are just getting started.
+        </p>
+        
+        <div style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #cbd5e1;">
+          <p style="font-size: 16px; color: #475569; margin-bottom: 5px;">Warm regards,</p>
+          <p style="font-size: 24px; font-weight: 700; color: #0f172a; font-family: 'Georgia', serif; font-style: italic;">Vaibhav Aggarwal</p>
+          <p style="font-size: 14px; color: #0d9488; font-weight: 600; text-transform: uppercase;">CEO, Sanjay Agarwal Pvt Ltd</p>
         </div>
       </div>
 
-      <div class="board-member-card">
-        <div class="board-member-info-box" style="background: #0d9488; color: #fff; padding: 40px; border-radius: 8px; display: flex; flex-direction: column; justify-content: center; min-height: 300px;">
-          <h3 style="font-size: 24px; font-weight: 600; margin-bottom: 12px; color: #fff;">Mr. Firoze Bhathena</h3>
-          <p style="font-size: 18px; margin-bottom: 8px; color: #fff;">Executive Director</p>
-          <p style="font-size: 16px; color: rgba(255,255,255,0.9);">Shapoorji Pallonji & Company Pvt. Ltd.</p>
+    </div>
+
+    <div class="board-header" style="margin-top: 100px;">
+      <h2 style="font-size: 32px; font-weight: 600; color: #0f172a; margin-bottom: 40px; border-bottom: 2px solid #0d9488; display: inline-block; padding-bottom: 8px;">Board of Directors</h2>
+    </div>
+
+    <div class="board-members-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px;">
+      
+      <div class="leader-card" style="padding: 30px; text-align: center; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px;">
+        <div class="leader-img-container" style="margin-bottom: 24px; aspect-ratio: 3/4; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,0.1);">
+          <img src="hero-site/images/img.png" alt="Mr. Firoze Bhathena" style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
         </div>
+        <h3 style="font-size: 22px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Mr. Firoze Bhathena</h3>
+        <p style="font-size: 16px; color: #0d9488; font-weight: 600; margin-bottom: 8px;">Executive Director</p>
+        <p style="font-size: 14px; color: #475569;">Shapoorji Pallonji & Company Pvt. Ltd.</p>
       </div>
 
-      <div class="board-member-card">
-        <div class="board-member-image" style="width: 100%; aspect-ratio: 3/4; overflow: hidden; border-radius: 8px; margin-bottom: 24px; background: #f1f5f9;">
-          <img src="hero-site/images/img2.png" alt="Board Member" style="width: 100%; height: 100%; object-fit: cover;">
+      <div class="leader-card" style="padding: 30px; text-align: center; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px;">
+        <div class="leader-img-container" style="margin-bottom: 24px; aspect-ratio: 3/4; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,0.1);">
+           <img src="hero-site/images/img2.png" alt="Director Name" style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
         </div>
-        <div class="board-member-info">
-          <h3 style="font-size: 20px; font-weight: 600; color: #0f172a; margin-bottom: 8px;">Mr. Director Name</h3>
-          <p style="font-size: 16px; color: #475569; margin-bottom: 4px;">Director</p>
-          <p style="font-size: 14px; color: #64748b;">Sanjay Agarwal Private Limited</p>
-        </div>
+        <h3 style="font-size: 22px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Mr. Director Name</h3>
+        <p style="font-size: 16px; color: #0d9488; font-weight: 600; margin-bottom: 8px;">Director</p>
+        <p style="font-size: 14px; color: #475569;">Sanjay Agarwal Private Limited</p>
       </div>
 
-      <div class="board-member-card">
-        <div class="board-member-image" style="width: 100%; aspect-ratio: 3/4; overflow: hidden; border-radius: 8px; margin-bottom: 24px; background: #f1f5f9;">
-          <img src="hero-site/images/img3.png" alt="Board Member" style="width: 100%; height: 100%; object-fit: cover;">
+      <div class="leader-card" style="padding: 30px; text-align: center; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px;">
+        <div class="leader-img-container" style="margin-bottom: 24px; aspect-ratio: 3/4; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,0.1);">
+           <img src="hero-site/images/img3.png" alt="Director Name" style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
         </div>
-        <div class="board-member-info">
-          <h3 style="font-size: 20px; font-weight: 600; color: #0f172a; margin-bottom: 8px;">Mr. Director Name</h3>
-          <p style="font-size: 16px; color: #475569; margin-bottom: 4px;">Director</p>
-          <p style="font-size: 14px; color: #64748b;">Sanjay Agarwal Private Limited</p>
-        </div>
+        <h3 style="font-size: 22px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Mr. Director Name</h3>
+        <p style="font-size: 16px; color: #0d9488; font-weight: 600; margin-bottom: 8px;">Director</p>
+        <p style="font-size: 14px; color: #475569;">Sanjay Agarwal Private Limited</p>
       </div>
 
-      <div class="board-member-card">
-        <div class="board-member-image" style="width: 100%; aspect-ratio: 3/4; overflow: hidden; border-radius: 8px; margin-bottom: 24px; background: #f1f5f9;">
-          <img src="hero-site/images/img4.png" alt="Board Member" style="width: 100%; height: 100%; object-fit: cover;">
-        </div>
-        <div class="board-member-info">
-          <h3 style="font-size: 20px; font-weight: 600; color: #0f172a; margin-bottom: 8px;">Mr. Director Name</h3>
-          <p style="font-size: 16px; color: #475569; margin-bottom: 4px;">Director</p>
-          <p style="font-size: 14px; color: #64748b;">Sanjay Agarwal Private Limited</p>
-        </div>
-      </div>
-
-      <div class="board-member-card">
-        <div class="board-member-image" style="width: 100%; aspect-ratio: 3/4; overflow: hidden; border-radius: 8px; margin-bottom: 24px; background: #f1f5f9;">
-          <img src="hero-site/images/image.png" alt="Board Member" style="width: 100%; height: 100%; object-fit: cover;">
-        </div>
-        <div class="board-member-info">
-          <h3 style="font-size: 20px; font-weight: 600; color: #0f172a; margin-bottom: 8px;">Ms. Director Name</h3>
-          <p style="font-size: 16px; color: #475569; margin-bottom: 4px;">Director</p>
-          <p style="font-size: 14px; color: #64748b;">Sanjay Agarwal Private Limited</p>
-        </div>
-      </div>
     </div>
 
   </div>
 </section>
 
-<!-- ================= FOOTER ================= -->
 <footer class="footer">
   <div class="container footer-container">
     <div class="footer-col footer-brand">
@@ -162,8 +296,10 @@
     <div class="footer-col">
       <h4>CONTACT</h4>
       <ul class="footer-contact">
-        <li>17 Shimla Enclave, G.M.S Road, Dehradun, Uttarakhand – 248001</li>
-        <li><a href="tel:+918077908191">+91 8077908191</a></li>
+        <li>Sanjay Agarwal
+            NEAR COMPANY GARDEN, 6/4142A, MADHO NAGAR,
+            SAHARANPUR, Saharanpur, Saharanpur, Uttar Pradesh, 247001</li>
+        <li><a href="tel:+919286718191">+91 9286718191</a></li>
         <li><a href="mailto:contact@sanjayagarwal.co.in">contact@sanjayagarwal.co.in</a></li>
       </ul>
     </div>
