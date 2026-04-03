@@ -19,7 +19,7 @@ const slides = [
     type: "video",   // 🔁 IMAGE → VIDEO
     src: "hero-site/images/video2.mp4",
     duration: 13000,
-    title: "A globally diversified organisation delivering challenging projects<br>in 40+ countries for over 160 years.",
+    title: "A globally diversified organisation delivering challenging projects<br>for over 39 years.",
     text: "Engineering & Construction • Energy • Water • Infrastructure • Real Estate • Financial Services"
   }
 ];
